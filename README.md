@@ -1,5 +1,5 @@
 # InvierteApp - Aplicación de Finanzas
-
+# Desarrollada por: Benjamín Pinto, Oscar Sepulveda y Nicolas Alvarado
 ## Descripción
 InvierteApp es una aplicación Android para gestionar inversiones en el mercado de valores. Permite a los usuarios registrarse, iniciar sesión y crear inversiones en diferentes acciones del mercado.
 
